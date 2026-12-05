@@ -1,0 +1,3 @@
+-> Confused with 404, 422 and 405
+-> API methods need brushing a bit
+-> Understood about API and methods + how to implement them by hand
