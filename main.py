@@ -5,7 +5,7 @@ app = FastAPI()
 
 @app.get("/")
 async def root():
-    return {"message" : "Hello! Getting started with FastAPI"}
+    return {"message" : "Hello! Getting started with FastAPI, trying to build an LLM Service App"}
 
 
 @app.get("/health")
