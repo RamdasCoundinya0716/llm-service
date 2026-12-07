@@ -1,12 +1,16 @@
 from pydantic import BaseModel, Field
 from fastapi import FastAPI
+import os
 
 app = FastAPI()
+
+@app.get("/config-check")
+async def config_check():
+    return {"secret_loaded": bool(os.getenv("DEMO_SECRET"))}
 
 @app.get("/")
 async def root():
     return {"message" : "Hello! Getting started with FastAPI, trying to build an LLM Service App"}
-
 
 @app.get("/health")
 async def health():
